@@ -19,5 +19,5 @@ export const MEDIA_CONFIG = {
   g3ParkingVideo: './media/g3-otopark-giris.mp4',
   carsiEntranceVideo: './media/carsi-giris.mp4',
   parkingPricesImage: './media/otopark-ucretleri.png',
-  campusPhoto: '',
+  campusPhoto: './media/kampus-giris.jpg',
 } as const;

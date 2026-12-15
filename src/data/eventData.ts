@@ -58,9 +58,8 @@ export const EVENT_INFO = {
   fullAddress: 'Maslak, 1453 Cd. No:77 D:232, 34398 Sarıyer/İstanbul',
   parkingPaymentUrl: 'https://qr.maslak1453gayrimenkul.com/otopark/login.faces',
   googleMapsUrl:
-    'https://www.google.com/maps/search/?api=1&query=Istanbul+Nisantasi+Universitesi+NeoTech+Kampus+Maslak+1453',
-  streetViewExternalUrl:
-    'https://www.google.com/maps/place/%C4%B0stanbul+Ni%C5%9Fanta%C5%9F%C4%B1+%C3%9Cniversitesi/@41.1193728,29.0097841,3a,66.4y,352h,89.26t/data=!3m8!1e1!3m6!1sCIABIhCGyV2L6nEpz--OCE0mxgj4!2e10!3e11!4m6!3m5!1s0x14cab728fc42dd33:0x17d213078fb809f4!8m2!3d41.1194229!4d29.0089683!16s%2Fg%2F11b6hpwzvs?hl=tr',
+    'https://www.google.com/maps/place/%C4%B0stanbul+Ni%C5%9Fanta%C5%9F%C4%B1+%C3%9Cniversitesi/@41.1194229,29.0042047,17z/data=!4m10!1m2!2m1!1sIstanbul+Nisantasi+Universitesi+NeoTech+Kampus+Maslak+1453!3m6!1s0x14cab728fc42dd33:0x17d213078fb809f4!8m2!3d41.1194229!4d29.0089683!15sCjpJc3RhbmJ1bCBOaXNhbnRhc2kgVW5pdmVyc2l0ZXNpIE5lb1RlY2ggS2FtcHVzIE1hc2xhayAxNDUzWjwiOmlzdGFuYnVsIG5pc2FudGFzaSB1bml2ZXJzaXRlc2kgbmVvdGVjaCBrYW1wdXMgbWFzbGFrIDE0NTOSAQp1bml2ZXJzaXR5mgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVJDTkZBeWFucFJSUkFC4AEA-gEECAAQOQ!16s%2Fg%2F11b6hpwzvs?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D',
+  streetViewExternalUrl: 'https://maps.app.goo.gl/ygY8FfMavMgx9F826',
   kommunityUrl:
     'https://kommunity.com/sap-community-turkey/events/sap-inside-track-istanbul-2026-c6c09a06',
   communityName: 'SAP Community Turkey',

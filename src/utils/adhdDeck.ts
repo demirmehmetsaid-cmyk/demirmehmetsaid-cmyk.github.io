@@ -1,3 +1,5 @@
+import { EVENT_INFO } from '../data/eventData';
+
 export type AdhdCardIconKey = 'calendar' | 'building' | 'car' | 'walk' | 'utensils' | 'star';
 
 export interface AdhdCardAction {
@@ -37,7 +39,7 @@ export const ADHD_BRIEF_CARDS: AdhdBriefCard[] = [
       {
         label: 'Google Maps Yol Tarifi',
         kind: 'external',
-        href: 'https://www.google.com/maps/search/?api=1&query=Istanbul+Nisantasi+Universitesi+NeoTech+Kampus+Maslak+1453',
+        href: EVENT_INFO.googleMapsUrl,
       },
     ],
   },
@@ -53,7 +55,7 @@ export const ADHD_BRIEF_CARDS: AdhdBriefCard[] = [
       {
         label: 'Otoparkı Online Öde',
         kind: 'external',
-        href: 'https://qr.maslak1453gayrimenkul.com/otopark/login.faces',
+        href: EVENT_INFO.parkingPaymentUrl,
       },
       {
         label: 'G3 Giriş Videosu',
